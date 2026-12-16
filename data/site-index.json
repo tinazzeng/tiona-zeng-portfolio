@@ -1,5 +1,11 @@
 {
   "projects": {
+    "you-who-have-only-ever-been-who-you-are-8faec184": {
+      "slug": "you-who-have-only-ever-been-who-you-are",
+      "route": "/fine-art/you-who-have-only-ever-been-who-you-are/",
+      "socialImage": "/assets/social/fine-art-you-who-have-only-ever-been-who-you-are.jpg",
+      "category": "fine-art"
+    },
     "everything-that-persists-exhibit-ii-fd19e1bc": {
       "slug": "everything-that-persists-exhibit-ii",
       "route": "/writing/everything-that-persists-exhibit-ii/",
@@ -18,16 +24,16 @@
       "socialImage": "/assets/social/writing-on-love-on-psychedelics.jpg",
       "category": "writing"
     },
-    "you-who-have-only-ever-been-who-you-are-8faec184": {
-      "slug": "you-who-have-only-ever-been-who-you-are",
-      "route": "/fine-art/you-who-have-only-ever-been-who-you-are/",
-      "socialImage": "/assets/social/fine-art-you-who-have-only-ever-been-who-you-are.jpg",
-      "category": "fine-art"
-    },
     "everthing-that-persists-exhibit-i-35ae1e87": {
       "slug": "everything-that-persists-exhibit-i",
       "route": "/fine-art/everything-that-persists-exhibit-i/",
       "socialImage": "/assets/social/fine-art-everything-that-persists-exhibit-i.jpg",
+      "category": "fine-art"
+    },
+    "perspectives-with-the-plumbob-7fe3e631": {
+      "slug": "perspectives-with-the-plumbob",
+      "route": "/fine-art/perspectives-with-the-plumbob/",
+      "socialImage": "/assets/social/fine-art-perspectives-with-the-plumbob.jpg",
       "category": "fine-art"
     },
     "met-gala-2023-best-worst-dressed-b780e529": {
@@ -50,49 +56,6 @@
     }
   },
   "media": {
-    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1787279755434-f8e2ad6b-7986-4358-8a58-abc75acf5d70-translation-guide.png": {
-      "width": 2940,
-      "height": 1600,
-      "hasAlpha": false,
-      "variants": {
-        "avif": [
-          {
-            "src": "/assets/media/ff58172cff674c-480.avif",
-            "width": 480
-          },
-          {
-            "src": "/assets/media/ff58172cff674c-880.avif",
-            "width": 880
-          },
-          {
-            "src": "/assets/media/ff58172cff674c-1440.avif",
-            "width": 1440
-          },
-          {
-            "src": "/assets/media/ff58172cff674c-1760.avif",
-            "width": 1760
-          }
-        ],
-        "webp": [
-          {
-            "src": "/assets/media/ff58172cff674c-480.webp",
-            "width": 480
-          },
-          {
-            "src": "/assets/media/ff58172cff674c-880.webp",
-            "width": 880
-          },
-          {
-            "src": "/assets/media/ff58172cff674c-1440.webp",
-            "width": 1440
-          },
-          {
-            "src": "/assets/media/ff58172cff674c-1760.webp",
-            "width": 1760
-          }
-        ]
-      }
-    },
     "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1787272948089-d0633ddf-0b9a-4b98-90e1-db28923672ab-cover-image.png": {
       "width": 1365,
       "height": 2048,
@@ -303,6 +266,49 @@
         ]
       }
     },
+    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1787279755434-f8e2ad6b-7986-4358-8a58-abc75acf5d70-translation-guide.png": {
+      "width": 2940,
+      "height": 1600,
+      "hasAlpha": false,
+      "variants": {
+        "avif": [
+          {
+            "src": "/assets/media/ff58172cff674c-480.avif",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/ff58172cff674c-880.avif",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/ff58172cff674c-1440.avif",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/ff58172cff674c-1760.avif",
+            "width": 1760
+          }
+        ],
+        "webp": [
+          {
+            "src": "/assets/media/ff58172cff674c-480.webp",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/ff58172cff674c-880.webp",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/ff58172cff674c-1440.webp",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/ff58172cff674c-1760.webp",
+            "width": 1760
+          }
+        ]
+      }
+    },
     "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1787276091962-66f5b7af-3a1b-404d-b3e3-63eb57c9196a-drawing.jpg": {
       "width": 3990,
       "height": 5320,
@@ -341,6 +347,522 @@
           },
           {
             "src": "/assets/media/e2fa06faec6ef1-1760.webp",
+            "width": 1760
+          }
+        ]
+      }
+    },
+    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1797425131580-8e634849-188f-441e-9e81-7c382baf9253-garden.jpg": {
+      "width": 6000,
+      "height": 4000,
+      "hasAlpha": false,
+      "variants": {
+        "avif": [
+          {
+            "src": "/assets/media/15fdbe962d9fe5-480.avif",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/15fdbe962d9fe5-880.avif",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/15fdbe962d9fe5-1440.avif",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/15fdbe962d9fe5-1760.avif",
+            "width": 1760
+          }
+        ],
+        "webp": [
+          {
+            "src": "/assets/media/15fdbe962d9fe5-480.webp",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/15fdbe962d9fe5-880.webp",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/15fdbe962d9fe5-1440.webp",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/15fdbe962d9fe5-1760.webp",
+            "width": 1760
+          }
+        ]
+      }
+    },
+    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1797425116677-8bc54eeb-76ba-4194-9ea5-6c7055ed2712-goodluck.jpg": {
+      "width": 5978,
+      "height": 3985,
+      "hasAlpha": false,
+      "variants": {
+        "avif": [
+          {
+            "src": "/assets/media/81e299a9ac9ab3-480.avif",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/81e299a9ac9ab3-880.avif",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/81e299a9ac9ab3-1440.avif",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/81e299a9ac9ab3-1760.avif",
+            "width": 1760
+          }
+        ],
+        "webp": [
+          {
+            "src": "/assets/media/81e299a9ac9ab3-480.webp",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/81e299a9ac9ab3-880.webp",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/81e299a9ac9ab3-1440.webp",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/81e299a9ac9ab3-1760.webp",
+            "width": 1760
+          }
+        ]
+      }
+    },
+    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1797425120289-8404901f-4ac2-4d46-a789-ad29213c6034-train.jpg": {
+      "width": 6000,
+      "height": 4000,
+      "hasAlpha": false,
+      "variants": {
+        "avif": [
+          {
+            "src": "/assets/media/ffd52584ff2963-480.avif",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/ffd52584ff2963-880.avif",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/ffd52584ff2963-1440.avif",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/ffd52584ff2963-1760.avif",
+            "width": 1760
+          }
+        ],
+        "webp": [
+          {
+            "src": "/assets/media/ffd52584ff2963-480.webp",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/ffd52584ff2963-880.webp",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/ffd52584ff2963-1440.webp",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/ffd52584ff2963-1760.webp",
+            "width": 1760
+          }
+        ]
+      }
+    },
+    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1797425122243-ce8bf040-3c32-4b8f-8ec8-07bc6799f42e-queens.jpg": {
+      "width": 6000,
+      "height": 4000,
+      "hasAlpha": false,
+      "variants": {
+        "avif": [
+          {
+            "src": "/assets/media/4f21eb5aa3f703-480.avif",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/4f21eb5aa3f703-880.avif",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/4f21eb5aa3f703-1440.avif",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/4f21eb5aa3f703-1760.avif",
+            "width": 1760
+          }
+        ],
+        "webp": [
+          {
+            "src": "/assets/media/4f21eb5aa3f703-480.webp",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/4f21eb5aa3f703-880.webp",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/4f21eb5aa3f703-1440.webp",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/4f21eb5aa3f703-1760.webp",
+            "width": 1760
+          }
+        ]
+      }
+    },
+    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1797425124691-50ca81e9-6ecb-49a9-993e-7997df422b2a-dunkin.jpg": {
+      "width": 6240,
+      "height": 4160,
+      "hasAlpha": false,
+      "variants": {
+        "avif": [
+          {
+            "src": "/assets/media/ea60b9091036b4-480.avif",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/ea60b9091036b4-880.avif",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/ea60b9091036b4-1440.avif",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/ea60b9091036b4-1760.avif",
+            "width": 1760
+          }
+        ],
+        "webp": [
+          {
+            "src": "/assets/media/ea60b9091036b4-480.webp",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/ea60b9091036b4-880.webp",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/ea60b9091036b4-1440.webp",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/ea60b9091036b4-1760.webp",
+            "width": 1760
+          }
+        ]
+      }
+    },
+    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1797425135108-4bcfb035-0146-43af-8bfc-38d206c4d947-penis.jpg": {
+      "width": 6000,
+      "height": 4000,
+      "hasAlpha": false,
+      "variants": {
+        "avif": [
+          {
+            "src": "/assets/media/06a9ab51050f5b-480.avif",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/06a9ab51050f5b-880.avif",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/06a9ab51050f5b-1440.avif",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/06a9ab51050f5b-1760.avif",
+            "width": 1760
+          }
+        ],
+        "webp": [
+          {
+            "src": "/assets/media/06a9ab51050f5b-480.webp",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/06a9ab51050f5b-880.webp",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/06a9ab51050f5b-1440.webp",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/06a9ab51050f5b-1760.webp",
+            "width": 1760
+          }
+        ]
+      }
+    },
+    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1797425136665-84772569-68ad-4de0-af07-7d4e97479c0e-squat.jpg": {
+      "width": 6240,
+      "height": 4160,
+      "hasAlpha": false,
+      "variants": {
+        "avif": [
+          {
+            "src": "/assets/media/0d6a0903c6c4f7-480.avif",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/0d6a0903c6c4f7-880.avif",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/0d6a0903c6c4f7-1440.avif",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/0d6a0903c6c4f7-1760.avif",
+            "width": 1760
+          }
+        ],
+        "webp": [
+          {
+            "src": "/assets/media/0d6a0903c6c4f7-480.webp",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/0d6a0903c6c4f7-880.webp",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/0d6a0903c6c4f7-1440.webp",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/0d6a0903c6c4f7-1760.webp",
+            "width": 1760
+          }
+        ]
+      }
+    },
+    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1797425140365-18a11c9a-5aba-47ba-b988-75cbe12d313f-thrifting.jpg": {
+      "width": 6000,
+      "height": 4000,
+      "hasAlpha": false,
+      "variants": {
+        "avif": [
+          {
+            "src": "/assets/media/93de4ee27a4455-480.avif",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/93de4ee27a4455-880.avif",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/93de4ee27a4455-1440.avif",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/93de4ee27a4455-1760.avif",
+            "width": 1760
+          }
+        ],
+        "webp": [
+          {
+            "src": "/assets/media/93de4ee27a4455-480.webp",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/93de4ee27a4455-880.webp",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/93de4ee27a4455-1440.webp",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/93de4ee27a4455-1760.webp",
+            "width": 1760
+          }
+        ]
+      }
+    },
+    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1797425142320-10c48c0b-3df7-43a7-8982-022677d7dafc-tv.jpg": {
+      "width": 5700,
+      "height": 3900,
+      "hasAlpha": false,
+      "variants": {
+        "avif": [
+          {
+            "src": "/assets/media/a5795ad227b5cd-480.avif",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/a5795ad227b5cd-880.avif",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/a5795ad227b5cd-1440.avif",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/a5795ad227b5cd-1760.avif",
+            "width": 1760
+          }
+        ],
+        "webp": [
+          {
+            "src": "/assets/media/a5795ad227b5cd-480.webp",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/a5795ad227b5cd-880.webp",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/a5795ad227b5cd-1440.webp",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/a5795ad227b5cd-1760.webp",
+            "width": 1760
+          }
+        ]
+      }
+    },
+    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1797425143504-988a17b6-dfd2-484e-9297-c86ed8631877-brownish-rooms.jpg": {
+      "width": 6600,
+      "height": 5100,
+      "hasAlpha": false,
+      "variants": {
+        "avif": [
+          {
+            "src": "/assets/media/8ad3468a8cbcf3-480.avif",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/8ad3468a8cbcf3-880.avif",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/8ad3468a8cbcf3-1440.avif",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/8ad3468a8cbcf3-1760.avif",
+            "width": 1760
+          }
+        ],
+        "webp": [
+          {
+            "src": "/assets/media/8ad3468a8cbcf3-480.webp",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/8ad3468a8cbcf3-880.webp",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/8ad3468a8cbcf3-1440.webp",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/8ad3468a8cbcf3-1760.webp",
+            "width": 1760
+          }
+        ]
+      }
+    },
+    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1797425148621-dd51ffbc-4da3-4798-b7cb-4f07d1936a18-bleecker.jpg": {
+      "width": 6000,
+      "height": 4000,
+      "hasAlpha": false,
+      "variants": {
+        "avif": [
+          {
+            "src": "/assets/media/4b11088633ab43-480.avif",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/4b11088633ab43-880.avif",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/4b11088633ab43-1440.avif",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/4b11088633ab43-1760.avif",
+            "width": 1760
+          }
+        ],
+        "webp": [
+          {
+            "src": "/assets/media/4b11088633ab43-480.webp",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/4b11088633ab43-880.webp",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/4b11088633ab43-1440.webp",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/4b11088633ab43-1760.webp",
+            "width": 1760
+          }
+        ]
+      }
+    },
+    "https://cglxyzcyfvbpsznntzar.supabase.co/storage/v1/object/public/portfolio-media/63ca7b79-cfee-4607-b571-7feb07e3aa64/1797425150447-c6ecda85-aec5-468f-a4d1-1fbfbd18cbc5-bleecker-brian.jpg": {
+      "width": 6000,
+      "height": 4000,
+      "hasAlpha": false,
+      "variants": {
+        "avif": [
+          {
+            "src": "/assets/media/40c97f40ed6b26-480.avif",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/40c97f40ed6b26-880.avif",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/40c97f40ed6b26-1440.avif",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/40c97f40ed6b26-1760.avif",
+            "width": 1760
+          }
+        ],
+        "webp": [
+          {
+            "src": "/assets/media/40c97f40ed6b26-480.webp",
+            "width": 480
+          },
+          {
+            "src": "/assets/media/40c97f40ed6b26-880.webp",
+            "width": 880
+          },
+          {
+            "src": "/assets/media/40c97f40ed6b26-1440.webp",
+            "width": 1440
+          },
+          {
+            "src": "/assets/media/40c97f40ed6b26-1760.webp",
             "width": 1760
           }
         ]
@@ -763,6 +1285,6 @@
   },
   "defaultSocialImage": "/assets/social/tiona-zeng-portfolio.jpg",
   "mediaPipelineVersion": "responsive-alpha-v1",
-  "contentHash": "54eb83e2b9a0271a23ff53b929bfd6dc87599cfd0a812a0da9396613423be4af",
-  "generatedAt": "2026-10-31T00:51:58.464298+00:00"
+  "contentHash": "29b621db6efdda769864bfcac39512769faf3a03689e822c9e1fd3e8ce447987",
+  "generatedAt": "2026-12-16T18:03:47.231110+00:00"
 }
