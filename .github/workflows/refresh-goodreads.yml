@@ -11,15 +11,20 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
-          node-version: 20
+          node-version: 24
+      # Use the Chrome installation on the GitHub-hosted Ubuntu runner.
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright-core@1.62.1
+      - run: node --test scripts/refresh-goodreads.test.mjs
       - run: node scripts/refresh-goodreads.mjs
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/current-reading.json
-          git diff --cached --quiet || git commit -m "Refresh Goodreads current reading"
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh Goodreads current reading"
           git push

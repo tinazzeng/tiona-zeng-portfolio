@@ -55,10 +55,6 @@ const listingCopy = {
   writing: "Words will always be my first love, my favorite medium. I prefer English; incorporate Mandarin Chinese; and occasionally explore Japanese.",
   projects: "Selected design work that I produced for “clients” such companies, clubs, and other such organizations."
 };
-const fallbackReading = [
-  { title: "In the Woods", author: "Tana French", url: "https://www.goodreads.com/book/show/2459785.In_the_Woods" },
-  { title: "Abundance", author: "Ezra Klein", url: "https://www.goodreads.com/book/show/176444106-abundance" }
-];
 const socialIcons = {
   linkedin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>',
   rednote: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>',
@@ -520,6 +516,7 @@ function renderReading(books) {
   const about = app.querySelector(".about");
   if (!about) return;
   about.querySelector(".currently-reading")?.remove();
+  if (!books.length) return;
   const section = document.createElement("section");
   section.className = "currently-reading";
   section.innerHTML = `<p class="eyebrow">currently reading</p><ol>${books.map(book => `<li><a href="${escapeHtml(book.url)}" target="_blank" rel="noreferrer"><em>${escapeHtml(book.title)}</em></a><span>by ${escapeHtml(book.author)}</span></li>`).join("")}</ol><a class="reading-profile" href="https://www.goodreads.com/user/show/34056305-tz" target="_blank" rel="noreferrer">view my goodreads <i class="external-link-icon" data-lucide="arrow-up-right" aria-hidden="true"></i></a>`;
@@ -527,9 +524,15 @@ function renderReading(books) {
   createIcons();
 }
 
-function loadReading() {
-  renderReading(fallbackReading);
-  fetch("/data/current-reading.json", { cache: "no-store" }).then(response => response.ok ? response.json() : Promise.reject()).then(payload => { if (Array.isArray(payload.books) && payload.books.length) renderReading(payload.books); }).catch(() => {});
+async function loadReading() {
+  try {
+    const response = await fetch("/data/current-reading.json", { cache: "no-store" });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const { books } = await response.json();
+    if (Array.isArray(books)) renderReading(books);
+  } catch (error) {
+    console.warn("Could not load the saved reading list.", error);
+  }
 }
 
 function updatePageMetadata(page, project) {
